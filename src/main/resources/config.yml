@@ -1,0 +1,47 @@
+# true  = كليك يمين بالكرت بينفذ الأمر اللي تحت.
+# false = الكرت مجرد شكل ومبيعملش حاجة.
+redeem-enabled: true
+
+# true = الكرت بيتشال بعد الاستخدام (موصى بيه، وإلا اللاعب يستخدمه بلا نهاية).
+consume-on-use: true
+
+# الأمر اللي بيتنفذ من الكونسول لما اللاعب يضغط كليك يمين بالكرت.
+# %player% = اسم اللاعب ، %amount% = رقم الكرت (1000 / 2000 ...)
+# الافتراضي مناسب لـ GriefPrevention (بيزوّد Claim Blocks).
+redeem-command: "acb %player% %amount%"
+
+gui-title: "Claim Blocks Shop"
+
+messages:
+  # %amount% = رقم الكرت
+  already-bought: "You already bought Claim Blocks %amount% before. You can't buy it again."
+
+# كل كرت يتشرى مرة واحدة بس لكل لاعب (يتصفّر بـ /landshopreset).
+# price = السعر بعملات OREO Coin
+# item-model = شكل الكرت من الريسورس باك
+# color = لون الاسم: اسم لون (green, aqua, red, gold, light_purple ...) أو hex زي #FF8800
+products:
+  claim1000:
+    amount: 1000
+    item-model: "landclaim:claim_1000"
+    color: "aqua"
+    price: 10
+    slot: 10
+  claim2000:
+    amount: 2000
+    item-model: "landclaim:claim_2000"
+    color: "yellow"
+    price: 20
+    slot: 12
+  claim5000:
+    amount: 5000
+    item-model: "landclaim:claim_5000"
+    color: "light_purple"
+    price: 50
+    slot: 14
+  claim10000:
+    amount: 10000
+    item-model: "landclaim:claim_10000"
+    color: "red"
+    price: 100
+    slot: 16
